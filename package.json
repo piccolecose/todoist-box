@@ -18,7 +18,7 @@
     "humanize-number": "0.0.2"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.38.4",
+    "@vercel/ncc": "^0.45.1",
     "husky": "9.1.7",
     "oxlint": "^1.95.0",
     "prettier": "3.10.2",
